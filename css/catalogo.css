@@ -1,0 +1,322 @@
+/* Organiza el catálogo debajo de la cabecera y centra su ancho máximo. */
+.catalogo-principal {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 20px 4% 56px;
+}
+
+/* Destaca el nombre de la sección abierta. */
+.titulo-catalogo {
+    margin: 0 0 24px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* Separa las tres filas de títulos del catálogo. */
+.seccion-catalogo {
+    margin: 28px 0;
+}
+
+/* Alinea los botones para avanzar o retroceder en cada fila del catálogo. */
+.controles-carrusel {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin: -4px 0 10px;
+}
+
+/* Da forma circular y centra el símbolo de los controles del carrusel. */
+.boton-carrusel {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border: 1px solid #555;
+    border-radius: 50%;
+    background: var(--app-surface-raised);
+    color: var(--app-text);
+    font: inherit;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* Resalta el control del carrusel cuando se puede usar y recibe atención. */
+.boton-carrusel:hover:not(:disabled),
+.boton-carrusel:focus-visible {
+    background: var(--app-brand);
+    border-color: var(--app-brand);
+}
+
+/* Atenúa el control del carrusel cuando no quedan elementos en esa dirección. */
+.boton-carrusel:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+/* Da jerarquía al título de cada fila. */
+.seccion-catalogo h2 {
+    margin: 0 0 12px;
+    font-size: 21px;
+}
+
+/* Muestra cinco carteles y permite desplazarse horizontalmente por la fila. */
+.rejilla-contenidos {
+    display: grid;
+    grid-auto-columns: calc((100% - 64px) / 5);
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    gap: 16px;
+    overflow-x: auto;
+    padding: 2px 2px 12px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-color: #555 #181818;
+    scrollbar-width: thin;
+}
+
+.rejilla-contenidos > .tarjeta-contenido {
+    scroll-snap-align: start;
+}
+
+/* Mantiene alineados el cartel y el título de cada contenido. */
+.tarjeta-contenido {
+    min-width: 0;
+}
+
+/* Crea carteles decorativos con CSS, sin necesitar imágenes externas. */
+/* Construye el espacio visual de cada cartel y permite animarlo al pasar el cursor. */
+.arte-cartel {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2 / 3;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px #0008;
+    transition: transform 0.2s ease;
+}
+
+/* Añade un degradado oscuro en la parte inferior para mejorar la lectura del texto. */
+.arte-cartel::after {
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, #000b);
+    content: "";
+}
+
+/* Amplía ligeramente el cartel para señalar la tarjeta enfocada con el cursor. */
+.tarjeta-contenido:hover .arte-cartel {
+    transform: scale(1.04);
+}
+
+/* Cada clase de cartel aporta una combinación de colores distinta mediante un degradado. */
+.cartel-1 { background: linear-gradient(145deg, #f05a4f, #24133d 75%); }
+.cartel-2 { background: linear-gradient(145deg, #f2b84b, #18385c 75%); }
+.cartel-3 { background: linear-gradient(145deg, #6d79d9, #101321 75%); }
+.cartel-4 { background: linear-gradient(145deg, #42bfd0, #17304d 75%); }
+.cartel-5 { background: linear-gradient(145deg, #99b65a, #3c194d 75%); }
+.cartel-6 { background: linear-gradient(145deg, #bd3345, #28102d 75%); }
+.cartel-7 { background: linear-gradient(145deg, #e1a95b, #3e2747 75%); }
+.cartel-8 { background: linear-gradient(145deg, #5cbb9a, #122b44 75%); }
+.cartel-9 { background: linear-gradient(145deg, #6676bd, #24202f 75%); }
+.cartel-10 { background: linear-gradient(145deg, #d77f9d, #34213f 75%); }
+.cartel-11 { background: linear-gradient(145deg, #347e9a, #081d36 75%); }
+.cartel-12 { background: linear-gradient(145deg, #a4a657, #403021 75%); }
+.cartel-13 { background: linear-gradient(145deg, #d06545, #26173d 75%); }
+.cartel-14 { background: linear-gradient(145deg, #6b74a9, #171828 75%); }
+.cartel-15 { background: linear-gradient(145deg, #9f537d, #1d294a 75%); }
+.cartel-16 { background: linear-gradient(145deg, #e0a34a, #542d3d); }
+.cartel-17 { background: linear-gradient(145deg, #4d93be, #182947); }
+.cartel-18 { background: linear-gradient(145deg, #b34f65, #35162b); }
+.cartel-19 { background: linear-gradient(145deg, #74b58a, #17372e); }
+.cartel-20 { background: linear-gradient(145deg, #7e73bd, #21183e); }
+.cartel-21 { background: linear-gradient(145deg, #c85d42, #381e36); }
+.cartel-22 { background: linear-gradient(145deg, #63a8a1, #15364a); }
+.cartel-23 { background: linear-gradient(145deg, #d79a43, #4a2935); }
+.cartel-24 { background: linear-gradient(145deg, #5e87c7, #1d2141); }
+.cartel-25 { background: linear-gradient(145deg, #9a659e, #30172f); }
+
+/* Mantiene los nombres de las obras legibles bajo sus carteles. */
+.tarjeta-contenido h3 {
+    margin: 8px 0 0;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+/* Reduce los espacios entre elementos en pantallas medianas. */
+@media (max-width: 900px) {
+    .menu-domiflix {
+        gap: 20px;
+    }
+
+    .enlaces {
+        gap: 12px;
+    }
+
+    .rejilla-contenidos {
+        grid-auto-columns: calc((100% - 24px) / 3);
+    }
+}
+
+/* Cambia la cabecera a una versión compacta en pantallas pequeñas. */
+@media (max-width: 1100px) {
+    .menu-domiflix {
+        min-height: 68px;
+        gap: 16px;
+    }
+
+    .logotipo img {
+        width: 90px;
+    }
+
+    .enlaces-escritorio {
+        display: none;
+    }
+
+    .menu-movil {
+        display: block;
+    }
+
+    .perfil {
+        gap: 0;
+    }
+
+}
+
+@media (max-width: 480px) {
+    /* En móviles muestra dos carteles por fila y reduce el espacio entre ellos. */
+    .rejilla-contenidos {
+        grid-auto-columns: calc((100% - 12px) / 2);
+        gap: 12px;
+    }
+
+    .titulo-catalogo {
+        font-size: 26px;
+    }
+}
+
+@media (min-width: 2000px) {
+    /* Aumenta tipografía, controles y espacios para aprovechar pantallas muy grandes. */
+    body {
+        font-size: clamp(18px, 0.55vw, 22px);
+    }
+
+    .menu-domiflix {
+        min-height: clamp(100px, 5vw, 144px);
+        gap: clamp(24px, 2vw, 56px);
+        padding-inline: clamp(64px, 5vw, 160px);
+    }
+
+    .logotipo img {
+        width: clamp(140px, 5vw, 190px);
+    }
+
+    .enlaces {
+        gap: clamp(18px, 1.1vw, 34px);
+    }
+
+    .enlaces a,
+    .perfil {
+        font-size: clamp(18px, 0.6vw, 24px);
+    }
+
+    .herramientas {
+        gap: clamp(14px, 0.8vw, 24px);
+        margin-left: auto;
+    }
+
+    .boton-icono svg {
+        width: clamp(26px, 1.1vw, 36px);
+        height: clamp(26px, 1.1vw, 36px);
+    }
+
+    .buscador input,
+    .filtros-buscador {
+        top: 48px;
+        width: clamp(260px, 12vw, 380px);
+    }
+
+    .filtros-buscador select {
+        width: 100px;
+    }
+
+    .buscador .filtros-buscador input {
+        width: auto;
+        flex: 1;
+    }
+
+    .avatar {
+        width: clamp(40px, 1.7vw, 56px);
+        height: clamp(40px, 1.7vw, 56px);
+    }
+
+    .flecha {
+        width: 12px;
+        height: 12px;
+    }
+
+    .opciones-perfil {
+        min-width: 200px;
+        padding: 10px;
+    }
+
+    .opciones-perfil a,
+    .opciones-idioma button {
+        gap: 14px;
+        padding: 12px 16px;
+        font-size: 18px;
+    }
+
+    .nombre-opcion-perfil {
+        font-size: 18px;
+    }
+
+    .opciones-idioma {
+        width: 220px;
+    }
+
+    .catalogo-principal {
+        width: 100%;
+        max-width: 2800px;
+        padding: 32px clamp(48px, 4vw, 112px) 80px;
+    }
+
+    .titulo-catalogo {
+        margin-bottom: 32px;
+        font-size: clamp(38px, 1.5vw, 56px);
+    }
+
+    .seccion-catalogo {
+        margin: 40px 0;
+    }
+
+    .seccion-catalogo h2 {
+        margin-bottom: 18px;
+        font-size: clamp(26px, 1vw, 36px);
+    }
+
+    .rejilla-contenidos {
+        grid-auto-columns: calc((100% - 80px) / 5);
+        gap: 20px;
+        padding-bottom: 16px;
+    }
+
+    .arte-cartel {
+        border-radius: 10px;
+    }
+
+    .tarjeta-contenido h3 {
+        margin-top: 12px;
+        font-size: clamp(18px, 0.7vw, 24px);
+    }
+
+    .controles-carrusel {
+        gap: 12px;
+        margin-bottom: 14px;
+    }
+
+    .boton-carrusel {
+        width: 48px;
+        height: 48px;
+        font-size: 28px;
+    }
+}
