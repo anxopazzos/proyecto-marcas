@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Configura idioma, escala, icono de pestaña y estilos de la página. -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="../../imagenes/domiflix-logo.png">
@@ -12,11 +12,11 @@
     <title>Inicio</title>
 </head>
 <body>
-    <!-- Cabecera compartida por las secciones del proyecto. -->
+
     <header class="menu-domiflix" aria-label="Menú principal de Domiflix">
-        <!-- Enlace con el logo para volver a la página de inicio. -->
+
         <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imagenes/domiflix-logo.svg" alt="DOMIFLIX"></a>
-        <!-- Navegación horizontal que se muestra en pantallas grandes. -->
+
         <nav class="enlaces-escritorio" aria-label="Navegación principal">
             <ul class="enlaces">
                 <li><a class="activo" href="inicio.html">Inicio</a></li>
@@ -26,7 +26,7 @@
                 <li><a href="mi-lista.html">Mi lista</a></li>
             </ul>
         </nav>
-        <!-- Alternativa plegable a los enlaces cuando la pantalla es pequeña. -->
+
         <details class="menu-movil">
             <summary><span data-traduccion="menu.browse">Explorar</span> <span class="flecha" aria-hidden="true"></span></summary>
             <nav aria-label="Navegación principal">
@@ -39,18 +39,18 @@
                 </ul>
             </nav>
         </details>
-        <!-- Agrupa el buscador y el menú para cambiar de usuario. -->
+
         <div class="herramientas">
-            <!-- Buscador desplegable hecho con elementos HTML nativos. -->
+
             <details class="buscador">
                 <summary class="boton-icono" aria-label="Abrir buscador">
-                    <!-- Dibuja la lupa usando formas SVG. -->
+
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                         <circle cx="10.8" cy="10.8" r="6.8"></circle>
                         <path d="m16 16 5 5"></path>
                     </svg>
                 </summary>
-                <!-- Campo para escribir un título. -->
+
                 <div class="filtros-buscador">
                     <input type="search" placeholder="Buscar títulos..." aria-label="Buscar títulos">
                     <select aria-label="Filtrar por tipo">
@@ -60,14 +60,14 @@
                     </select>
                 </div>
             </details>
-            <!-- Este menú permite cambiar el idioma de toda la interfaz. -->
+
             <details class="selector-idioma">
-                <!-- Al pulsar este resumen se abre o se cierra la lista. -->
+
                 <summary class="perfil" aria-label="Idioma">
                     <span data-traduccion="language.label">Idioma</span>
                     <span class="flecha" aria-hidden="true"></span>
                 </summary>
-                <!-- Cada botón lleva el código que idioma.js usa para aplicar ese idioma. -->
+
                 <div class="opciones-idioma">
                     <button type="button" data-idioma="es">Español</button>
                     <button type="button" data-idioma="en">English</button>
@@ -81,7 +81,7 @@
                     <button type="button" data-idioma="ja">日本語</button>
                 </div>
             </details>
-            <!-- El desplegable enlaza con los perfiles y muestra sus avatares. -->
+
             <details class="selector-perfil">
                 <summary class="perfil" aria-label="Cambiar de usuario">
                     <span class="avatar" aria-hidden="true">
@@ -99,7 +99,7 @@
             </details>
         </div>
     </header>
-    <!-- Inicio agrupa el catálogo en tres filas de cinco contenidos. -->
+
     <main class="catalogo-principal">
         <h1 class="titulo-catalogo" data-traduccion="page.home.heading">Inicio</h1>
         <section class="seccion-catalogo" aria-labelledby="fila-inicio-uno">

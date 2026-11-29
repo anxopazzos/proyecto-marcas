@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Configura idioma, escala, icono de pestaña y estilos de la página. -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="../../imagenes/domiflix-logo.png">
@@ -12,11 +12,11 @@
     <title>Series</title>
 </head>
 <body>
-    <!-- Cabecera compartida por las secciones del proyecto. -->
+
     <header class="menu-domiflix" aria-label="Menú principal de Domiflix">
-        <!-- Enlace con el logo para volver a la página de inicio. -->
+
         <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imagenes/domiflix-logo.svg" alt="DOMIFLIX"></a>
-        <!-- Navegación horizontal; Series se marca como sección actual. -->
+
         <nav class="enlaces-escritorio" aria-label="Navegación principal">
             <ul class="enlaces">
                 <li><a href="inicio.html">Inicio</a></li>
@@ -26,7 +26,7 @@
                 <li><a href="mi-lista.html">Mi lista</a></li>
             </ul>
         </nav>
-        <!-- Alternativa plegable a los enlaces cuando la pantalla es pequeña. -->
+
         <details class="menu-movil">
             <summary>Explorar <span class="flecha" aria-hidden="true"></span></summary>
             <nav aria-label="Navegación principal">
@@ -39,9 +39,9 @@
                 </ul>
             </nav>
         </details>
-        <!-- Agrupa el buscador y el menú para cambiar de usuario. -->
+
         <div class="herramientas">
-            <!-- Buscador desplegable hecho con elementos HTML nativos. -->
+
             <details class="buscador">
                 <summary class="boton-icono" aria-label="Abrir buscador">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -58,14 +58,14 @@
                     </select>
                 </div>
             </details>
-            <!-- Este menú permite cambiar el idioma de toda la interfaz. -->
+
             <details class="selector-idioma">
-                <!-- Al pulsar este resumen se abre o se cierra la lista. -->
+
                 <summary class="perfil" aria-label="Idioma">
                     <span data-traduccion="language.label">Idioma</span>
                     <span class="flecha" aria-hidden="true"></span>
                 </summary>
-                <!-- Cada botón lleva el código que idioma.js usa para aplicar ese idioma. -->
+
                 <div class="opciones-idioma">
                     <button type="button" data-idioma="es">Español</button>
                     <button type="button" data-idioma="en">English</button>
@@ -79,7 +79,7 @@
                     <button type="button" data-idioma="ja">日本語</button>
                 </div>
             </details>
-            <!-- El desplegable enlaza con los perfiles y muestra sus avatares. -->
+
             <details class="selector-perfil">
                 <summary class="perfil" aria-label="Cambiar de usuario">
                     <span class="avatar" aria-hidden="true">

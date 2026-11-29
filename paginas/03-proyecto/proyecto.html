@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Configura la página y el color que puede usar el navegador en su interfaz. -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#111111">
-    <!-- Carga el icono de pestaña y los estilos del menú y las transiciones. -->
+
     <link rel="icon" type="image/png" href="../../imagenes/domiflix-logo.png">
     <title>Menú de Domiflix</title>
     <link rel="stylesheet" href="../../css/paginas/proyecto.css">
@@ -14,12 +14,12 @@
     <script src="../../js/filtros.js" defer></script>
 </head>
 <body>
-    <!-- Cabecera principal: logo, navegación y controles de la cuenta. -->
+
     <header class="menu-domiflix" aria-label="Menú principal de Domiflix">
-        <!-- El logo también enlaza con la página de inicio del proyecto. -->
+
         <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imagenes/domiflix-logo.svg" alt="DOMIFLIX"></a>
 
-        <!-- Enlaces visibles en pantallas grandes; marca Inicio como sección activa. -->
+
         <nav class="enlaces-escritorio" aria-label="Navegación principal">
             <ul class="enlaces">
                 <li><a class="activo" href="inicio.html">Inicio</a></li>
@@ -30,7 +30,7 @@
             </ul>
         </nav>
 
-        <!-- Menú plegable que ofrece las mismas secciones en pantallas pequeñas. -->
+
         <details class="menu-movil">
             <summary><span data-traduccion="menu.browse">Explorar</span> <span class="flecha" aria-hidden="true"></span></summary>
             <nav aria-label="Navegación principal">
@@ -44,18 +44,18 @@
             </nav>
         </details>
 
-        <!-- Reúne el buscador y el selector de usuario en el extremo de la cabecera. -->
+
         <div class="herramientas">
-            <!-- details y summary permiten abrir el buscador sin JavaScript. -->
+
             <details class="buscador">
                 <summary class="boton-icono" aria-label="Abrir buscador">
-                    <!-- Dibuja el icono de lupa con SVG. -->
+
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                         <circle cx="10.8" cy="10.8" r="6.8"></circle>
                         <path d="m16 16 5 5"></path>
                     </svg>
                 </summary>
-                <!-- Campo para escribir títulos que se quieran buscar. -->
+
                 <div class="filtros-buscador">
                     <input type="search" placeholder="Buscar títulos..." aria-label="Buscar títulos">
                     <select aria-label="Filtrar por tipo">
@@ -65,14 +65,14 @@
                     </select>
                 </div>
             </details>
-            <!-- Este menú permite cambiar el idioma de toda la interfaz. -->
+
             <details class="selector-idioma">
-                <!-- Al pulsar este resumen se abre o se cierra la lista. -->
+
                 <summary class="perfil" aria-label="Idioma">
                     <span data-traduccion="language.label">Idioma</span>
                     <span class="flecha" aria-hidden="true"></span>
                 </summary>
-                <!-- Cada botón lleva el código que idioma.js usa para aplicar ese idioma. -->
+
                 <div class="opciones-idioma">
                     <button type="button" data-idioma="es">Español</button>
                     <button type="button" data-idioma="en">English</button>
@@ -86,7 +86,7 @@
                     <button type="button" data-idioma="ja">日本語</button>
                 </div>
             </details>
-            <!-- El fragmento de la URL selecciona el avatar mostrado con CSS. -->
+
             <details class="selector-perfil">
                 <summary class="perfil" aria-label="Cambiar de usuario">
                     <span class="avatar" aria-hidden="true">
@@ -96,7 +96,7 @@
                     </span>
                     <span class="flecha" aria-hidden="true"></span>
                 </summary>
-                <!-- Cada avatar enlaza con su perfil; Anxo usa su foto y faltan las de Diego y Bampe. -->
+
                 <nav class="opciones-perfil" aria-label="Cambiar de usuario">
                     <a href="proyecto.html#anxo" aria-label="Anxo"><span class="avatar" aria-hidden="true"><img src="../../imagenes/anxo.png" alt=""></span><span class="nombre-opcion-perfil">Anxo</span></a>
                     <a href="proyecto.html#diego" aria-label="Diego"><span class="avatar" aria-hidden="true">D</span><span class="nombre-opcion-perfil">Diego</span></a>
@@ -105,7 +105,7 @@
             </details>
         </div>
     </header>
-    <!-- Inicio agrupa el catálogo en tres filas de cinco contenidos. -->
+
     <main class="catalogo-principal">
         <h1 class="titulo-catalogo" data-traduccion="page.home.heading">Inicio</h1>
         <section class="seccion-catalogo" aria-labelledby="fila-inicio-uno">

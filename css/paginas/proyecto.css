@@ -1,6 +1,6 @@
-/* Carga los estilos compartidos de la cabecera, navegación y controles. */
+
 @import url("../interfaz.css");
-/* Añade los estilos de las secciones y tarjetas del catálogo. */
+
 @import url("../catalogo.css");
-/* Carga los estilos de la portada, introducción y selección de perfiles. */
+
 @import url("../entrada.css");

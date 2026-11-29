@@ -1,9 +1,11 @@
-/* Guarda los colores y espacios reutilizados por la portada y los perfiles. */
+
 :root {
     --entry-background: #111;
     --entry-text: #fff;
     --entry-muted: #ccc;
     --entry-brand: #e50914;
+    --entry-border: #777;
+    --entry-overlay: rgb(17 17 17 / 85%);
     --entry-intro-background: #111;
     --entry-profile-diego: #0876a8;
     --entry-profile-bampe: #7042a8;
@@ -11,12 +13,12 @@
     --entry-profile-gap: 24px;
 }
 
-/* Hace que ancho y alto incluyan también el borde y el relleno. */
+
 * {
     box-sizing: border-box;
 }
 
-/* Establece el fondo, la tipografía y los colores base de entrada y perfiles. */
+
 body {
     min-height: 100vh;
     margin: 0;
@@ -25,7 +27,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Centra el contenido de las pantallas de introducción y selector. */
+
 .pagina-introduccion,
 .pagina-perfiles,
 .pagina-inicial {
@@ -35,7 +37,7 @@ body {
     text-align: center;
 }
 
-/* Organiza el logo y la instrucción de la pantalla inicial. */
+
 .pagina-inicial main {
     display: grid;
     justify-items: center;
@@ -43,7 +45,7 @@ body {
     padding: 24px;
 }
 
-/* Convierte el logo de la portada en el enlace que inicia la intro. */
+
 .enlace-logo-inicio img {
     display: block;
     width: min(480px, 88vw);
@@ -57,19 +59,19 @@ body {
     transform: scale(1.05);
 }
 
-/* Da un color suave a la instrucción de inicio. */
+
 .pagina-inicial p {
     margin: 0;
     color: var(--entry-muted);
 }
 
-/* Iguala el fondo de la introducción al de las demás páginas y añade un fundido. */
+
 .pagina-introduccion {
     background: var(--entry-intro-background);
     animation: fundido-introduccion 0.7s ease both;
 }
 
-/* Centra el logo a su tamaño adaptable y ejecuta la animación durante los 3,6 segundos de la intro. */
+
 .logo-introduccion {
     display: block;
     width: min(480px, 88vw);
@@ -77,12 +79,12 @@ body {
     animation: crecer-logo 3.6s ease-in-out both;
 }
 
-/* Añade espacio alrededor del selector de perfiles. */
+
 .pagina-perfiles main {
     padding: 24px;
 }
 
-/* Da formato al título y lo hace aparecer suavemente al cargar la pantalla de perfiles. */
+
 .pagina-perfiles h1 {
     margin-bottom: 32px;
     font-size: 2rem;
@@ -90,14 +92,14 @@ body {
     animation: aparecer-perfiles 0.7s ease both;
 }
 
-/* Coloca las tarjetas de perfiles en una fila centrada. */
+
 .perfiles {
     display: flex;
     justify-content: center;
     gap: var(--entry-profile-gap);
 }
 
-/* Da estilo a cada perfil y prepara su entrada animada. */
+
 .enlace-perfil {
     width: 120px;
     color: var(--entry-muted);
@@ -106,16 +108,16 @@ body {
 }
 
 .enlace-perfil:nth-child(2) {
-    /* Retrasa un poco el segundo perfil para que las tarjetas entren una tras otra. */
+
     animation-delay: 0.12s;
 }
 
 .enlace-perfil:nth-child(3) {
-    /* Retrasa más el tercer perfil para completar la entrada escalonada. */
+
     animation-delay: 0.24s;
 }
 
-/* Crea un avatar con inicial para perfiles que no tienen foto. */
+
 .icono-perfil {
     display: grid;
     width: 100%;
@@ -128,7 +130,7 @@ body {
     font-size: 48px;
 }
 
-/* Recorta la foto de Anxo para ajustarla a su tarjeta cuadrada. */
+
 .foto-perfil {
     display: block;
     width: 100%;
@@ -138,7 +140,7 @@ body {
     object-fit: cover;
 }
 
-/* Asigna colores distintos a las iniciales de Diego y Bampe. */
+
 .enlace-perfil:nth-child(2) .icono-perfil {
     background: var(--entry-profile-diego);
 }
@@ -147,13 +149,13 @@ body {
     background: var(--entry-profile-bampe);
 }
 
-/* Aclara el nombre del perfil al pasar el cursor. */
+
 .enlace-perfil:hover {
     color: white;
 }
 
-/* Define la animación de opacidad usada al mostrar la intro. */
-/* Define el fundido sencillo usado para mostrar elementos gradualmente. */
+
+
 @keyframes aparecer {
     from {
         opacity: 0;
@@ -164,31 +166,31 @@ body {
 }
 
 @keyframes crecer-logo {
-    /* El logo comienza pequeño y transparente. */
+
     0% {
         opacity: 0;
         transform: scale(0.7);
     }
-    /* Aparece y alcanza su tamaño normal al principio de la intro. */
+
     18% {
         opacity: 1;
         transform: scale(1);
     }
-    /* Se mantiene visible brevemente antes del efecto de salida. */
+
     58% {
         opacity: 1;
         transform: scale(1);
     }
-    /* Se agranda hasta salir del encuadre mientras desaparece. */
+
     100% {
         opacity: 0;
         transform: scale(4);
     }
 }
 
-/* Hace aparecer gradualmente el fondo de la pantalla de introducción. */
+
 @keyframes fundido-introduccion {
-    /* Hace aparecer el fondo negro de la pantalla de entrada. */
+
     from {
         opacity: 0;
     }
@@ -197,9 +199,9 @@ body {
     }
 }
 
-/* Desplaza el título y las tarjetas hacia arriba mientras aparecen. */
+
 @keyframes aparecer-perfiles {
-    /* Las tarjetas y el título entran desde abajo mientras se vuelven visibles. */
+
     from {
         opacity: 0;
         transform: translateY(14px);
@@ -210,7 +212,7 @@ body {
     }
 }
 
-/* Anima el logo al entrar en la pagina inicial. */
+
 @keyframes entrada-logo {
     from {
         opacity: 0;
@@ -222,29 +224,29 @@ body {
     }
 }
 
-/* Activa transiciones entre documentos en navegadores compatibles. */
+
 @view-transition {
     navigation: auto;
 }
 
-/* Desvanece la página anterior al navegar. */
+
 ::view-transition-old(root) {
     animation: desaparecer 0.65s ease both;
 }
 
-/* Hace aparecer gradualmente la nueva página. */
+
 ::view-transition-new(root) {
     animation: aparecer 0.65s ease both;
 }
 
-/* Define el desvanecimiento de salida. */
+
 @keyframes desaparecer {
     to {
         opacity: 0;
     }
 }
 
-/* Reduce el espacio y el tamaño de las tarjetas en móviles. */
+
 @media (max-width: 480px) {
     .perfiles {
         gap: 12px;
@@ -255,7 +257,7 @@ body {
     }
 }
 
-/* Amplía tamaños y espacios para aprovechar pantallas muy grandes. */
+
 @media (min-width: 2000px) {
     .enlace-logo-inicio img,
     .logo-introduccion {
@@ -301,9 +303,9 @@ body {
     }
 }
 
-/* Cambia los movimientos amplios por fundidos si el usuario reduce movimiento. */
+
 @media (prefers-reduced-motion: reduce) {
-    /* Evita zooms y transiciones de página si el usuario pidió menos movimiento. */
+
     .enlace-logo-inicio img,
     ::view-transition-old(root),
     ::view-transition-new(root) {
@@ -311,12 +313,12 @@ body {
     }
 
     .pagina-introduccion {
-        /* Conserva solo un fundido corto y suave para la pantalla de entrada. */
+
         animation: fundido-introduccion 0.4s ease both;
     }
 
     .logo-introduccion {
-        /* Mantiene visible el logo con opacidad, sin agrandarlo. */
+
         animation: crecer-logo-reducido 3.6s ease both;
     }
 
@@ -330,9 +332,9 @@ body {
     }
 }
 
-/* Mantiene el logo visible y lo desvanece sin aplicarle zoom. */
+
 @keyframes crecer-logo-reducido {
-    /* Versión accesible: el logo aparece y se desvanece sin movimiento. */
+
     0%,
     100% {
         opacity: 0;

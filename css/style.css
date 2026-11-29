@@ -15,12 +15,12 @@
     --app-nav-font-size: 24px;
 }
 
-/* Incluye bordes y rellenos dentro del tamaño declarado de cada elemento. */
+
 * {
     box-sizing: border-box;
 }
 
-/* Estilos generales compartidos por las páginas del menú. */
+
 body {
     margin: 0;
     background: var(--app-background);
@@ -28,7 +28,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Alinea horizontalmente la cabecera y sus elementos principales. */
+
 .menu-domiflix,
 .enlaces,
 .herramientas,
@@ -38,32 +38,32 @@ body {
     align-items: center;
 }
 
-/* Da altura, separación y márgenes internos a la barra superior. */
+
 .menu-domiflix {
     min-height: 80px;
     gap: var(--app-header-gap);
     padding: 0 var(--app-header-gutter);
 }
 
-/* Presenta el logotipo como enlace sin subrayado. */
+
 .logotipo {
     display: block;
     text-decoration: none;
 }
 
-/* Ajusta el tamaño del logo y evita espacio bajo la imagen. */
+
 .logotipo img {
     display: block;
     width: 110px;
     height: auto;
 }
 
-/* Coloca la navegación junto al logotipo. */
+
 .enlaces-escritorio {
     margin-left: clamp(8px, 1vw, 18px);
 }
 
-/* Coloca los enlaces en fila y quita el estilo de lista. */
+
 .enlaces {
     gap: var(--app-nav-gap);
     margin: 0;
@@ -71,7 +71,7 @@ body {
     list-style: none;
 }
 
-/* Define el aspecto común de los enlaces de navegación. */
+
 .enlaces a {
     color: var(--app-text-muted);
     font-size: var(--app-nav-font-size);
@@ -79,19 +79,19 @@ body {
     white-space: nowrap;
 }
 
-/* Resalta el enlace activo y los enlaces bajo el cursor. */
+
 .enlaces a:hover,
 .enlaces .activo {
     color: var(--app-text);
 }
 
-/* Mantiene juntos el buscador y los selectores de cabecera. */
+
 .herramientas {
     gap: var(--app-tools-gap);
     margin-left: auto;
 }
 
-/* Estiliza los controles plegables y el botón del menú móvil. */
+
 .boton-icono,
 .menu-movil summary {
     padding: 4px;
@@ -100,7 +100,7 @@ body {
     list-style: none;
 }
 
-/* Define el tamaño y el trazo del icono de búsqueda SVG. */
+
 .boton-icono svg {
     width: 22px;
     height: 22px;
@@ -108,12 +108,12 @@ body {
     stroke: currentColor;
 }
 
-/* Sirve de referencia para colocar el campo del buscador. */
+
 .buscador {
     position: relative;
 }
 
-/* Muestra el campo de búsqueda debajo del icono de lupa. */
+
 .buscador input {
     position: absolute;
     top: 36px;
@@ -154,13 +154,13 @@ body {
     display: none;
 }
 
-/* Oculta las listas hasta que coincida el perfil seleccionado. */
+
 .listas-perfil {
     display: none;
 }
 
-/* Compara el perfil guardado en el body con data-perfil-lista de cada bloque. */
-/* Al cambiar de perfil, solo el bloque con el mismo nombre queda visible. */
+
+
 body[data-perfil="anxo"] .listas-perfil[data-perfil-lista="anxo"],
 body[data-perfil="diego"] .listas-perfil[data-perfil-lista="diego"],
 body[data-perfil="bampe"] .listas-perfil[data-perfil-lista="bampe"],
@@ -178,36 +178,36 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     display: block;
 }
 
-/* Alinea el avatar de cabecera con la flecha desplegable. */
+
 .perfil {
     gap: 8px;
     color: var(--app-text);
     text-decoration: none;
 }
 
-/* Permite posicionar el selector de perfiles respecto a su botón. */
+
 .selector-perfil {
     position: relative;
 }
 
-/* Sitúa el desplegable de idiomas respecto a su botón de cabecera. */
+
 .selector-idioma {
     position: relative;
 }
 
-/* Hace que la parte superior del selector parezca un botón. */
+
 .selector-perfil summary {
     cursor: pointer;
     list-style: none;
 }
 
-/* Permite abrir y cerrar la lista de idiomas. */
+
 .selector-idioma summary {
     cursor: pointer;
     list-style: none;
 }
 
-/* Coloca el desplegable de avatares debajo del botón de perfil. */
+
 .opciones-perfil {
     position: absolute;
     top: calc(100% + 8px);
@@ -219,7 +219,7 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     background: var(--app-surface);
 }
 
-/* Alinea el avatar y el nombre de cada usuario en el desplegable. */
+
 .opciones-perfil a {
     display: flex;
     align-items: center;
@@ -229,19 +229,19 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     text-decoration: none;
 }
 
-/* Ajusta el tamaño del nombre junto al avatar. */
+
 .nombre-opcion-perfil {
     font-size: 14px;
 }
 
-/* Resalta la opción de perfil al pasar el cursor o usar el teclado. */
+
 .opciones-perfil a:hover,
 .opciones-perfil a:focus-visible {
     color: var(--app-text);
     background: var(--app-border);
 }
 
-/* Presenta las opciones de idioma debajo del botón. */
+
 .opciones-idioma {
     position: absolute;
     top: calc(100% + 8px);
@@ -255,7 +255,7 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     background: var(--app-surface);
 }
 
-/* Da formato a cada botón de idioma dentro de la lista. */
+
 .opciones-idioma button {
     display: block;
     width: 100%;
@@ -268,7 +268,7 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     cursor: pointer;
 }
 
-/* Resalta el idioma enfocado o el que está seleccionado. */
+
 .opciones-idioma button:hover,
 .opciones-idioma button:focus-visible,
 .opciones-idioma button[aria-pressed="true"] {
@@ -276,7 +276,7 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     background: var(--app-border);
 }
 
-/* Da forma y color de fondo a los avatares y sus iniciales. */
+
 .avatar {
     display: grid;
     width: 32px;
@@ -286,7 +286,7 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     background: #1689d4;
 }
 
-/* Recorta las fotos para que llenen el espacio del avatar. */
+
 .avatar img {
     width: 100%;
     height: 100%;
@@ -294,20 +294,20 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     object-fit: cover;
 }
 
-/* Oculta los avatares no seleccionados en el menú principal. */
+
 .opcion-avatar {
     display: none;
     width: 100%;
     height: 100%;
 }
 
-/* Enseña el avatar cuyo fragmento coincide con el de la dirección URL. */
+
 .opcion-avatar:target {
     display: grid;
     place-items: center;
 }
 
-/* El perfil activo se aplica al avatar en todas las páginas enlazadas. */
+
 body[data-perfil="anxo"] #anxo.opcion-avatar,
 body[data-perfil="diego"] #diego.opcion-avatar,
 body[data-perfil="bampe"] #bampe.opcion-avatar {
@@ -315,8 +315,8 @@ body[data-perfil="bampe"] #bampe.opcion-avatar {
     place-items: center;
 }
 
-/* Oculta el avatar genérico cuando hay un perfil seleccionado. */
-/* Dibuja la flecha que acompaña a los menús desplegables. */
+
+
 .flecha {
     width: 9px;
     height: 9px;
@@ -325,18 +325,18 @@ body[data-perfil="bampe"] #bampe.opcion-avatar {
     transform: rotate(45deg);
 }
 
-/* Oculta el menú móvil por defecto y prepara su panel desplegable. */
+
 .menu-movil {
     display: none;
     position: relative;
 }
 
-/* Quita el marcador predeterminado de los elementos summary en WebKit. */
+
 summary::-webkit-details-marker {
     display: none;
 }
 
-/* Coloca y estiliza la lista de navegación que se abre en móvil. */
+
 .menu-movil .enlaces {
     position: absolute;
     top: 28px;
@@ -351,21 +351,21 @@ summary::-webkit-details-marker {
     background: var(--app-surface);
 }
 
-/* Organiza el catálogo debajo de la cabecera y centra su ancho máximo. */
+
 .catalogo-principal {
     max-width: 1600px;
     margin: 0 auto;
     padding: 20px 4% 56px;
 }
 
-/* Destaca el nombre de la sección abierta. */
+
 .titulo-catalogo {
     margin: 0 0 24px;
     font-size: 30px;
     font-weight: 600;
 }
 
-/* Separa las tres filas de títulos del catálogo. */
+
 .seccion-catalogo {
     margin: 28px 0;
 }
@@ -403,13 +403,13 @@ summary::-webkit-details-marker {
     cursor: default;
 }
 
-/* Da jerarquía al título de cada fila. */
+
 .seccion-catalogo h2 {
     margin: 0 0 12px;
     font-size: 21px;
 }
 
-/* Muestra cinco carteles y permite desplazarse horizontalmente por la fila. */
+
 .rejilla-contenidos {
     display: grid;
     grid-auto-columns: calc((100% - 64px) / 5);
@@ -428,12 +428,12 @@ summary::-webkit-details-marker {
     scroll-snap-align: start;
 }
 
-/* Mantiene alineados el cartel y el título de cada contenido. */
+
 .tarjeta-contenido {
     min-width: 0;
 }
 
-/* Crea carteles decorativos con CSS, sin necesitar imágenes externas. */
+
 .arte-cartel {
     position: relative;
     overflow: hidden;
@@ -480,14 +480,14 @@ summary::-webkit-details-marker {
 .cartel-24 { background: linear-gradient(145deg, #5e87c7, #1d2141); }
 .cartel-25 { background: linear-gradient(145deg, #9a659e, #30172f); }
 
-/* Mantiene los nombres de las obras legibles bajo sus carteles. */
+
 .tarjeta-contenido h3 {
     margin: 8px 0 0;
     font-size: 15px;
     font-weight: normal;
 }
 
-/* Reduce los espacios entre elementos en pantallas medianas. */
+
 @media (max-width: 900px) {
     .menu-domiflix {
         gap: 20px;
@@ -502,7 +502,7 @@ summary::-webkit-details-marker {
     }
 }
 
-/* Cambia la cabecera a una versión compacta en pantallas pequeñas. */
+
 @media (max-width: 1100px) {
     .menu-domiflix {
         min-height: 68px;

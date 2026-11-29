@@ -1,114 +1,110 @@
-/* Organiza el catálogo debajo de la cabecera y centra su ancho máximo. */
+
 .catalogo-principal {
     max-width: 1600px;
     margin: 0 auto;
     padding: 20px 4% 56px;
 }
 
-/* Destaca el nombre de la sección abierta. */
+
 .titulo-catalogo {
     margin: 0 0 24px;
     font-size: 30px;
     font-weight: 600;
 }
 
-/* Separa las tres filas de títulos del catálogo. */
+
 .seccion-catalogo {
     margin: 28px 0;
 }
 
-/* Alinea los botones para avanzar o retroceder en cada fila del catálogo. */
+
 .controles-carrusel {
     display: flex;
     justify-content: flex-end;
-    gap: 8px;
     margin: -4px 0 10px;
 }
 
-/* Da forma circular y centra el símbolo de los controles del carrusel. */
+.controles-carrusel button {
+    margin-left: 8px;
+}
+
+
 .boton-carrusel {
-    display: grid;
+    display: flex;
     width: 36px;
     height: 36px;
-    place-items: center;
+    align-items: center;
+    justify-content: center;
     border: 1px solid #555;
     border-radius: 50%;
-    background: var(--app-surface-raised);
-    color: var(--app-text);
+    background: #222;
+    color: #fff;
     font: inherit;
     font-size: 22px;
     line-height: 1;
     cursor: pointer;
 }
 
-/* Resalta el control del carrusel cuando se puede usar y recibe atención. */
+
 .boton-carrusel:hover:not(:disabled),
-.boton-carrusel:focus-visible {
-    background: var(--app-brand);
-    border-color: var(--app-brand);
+.boton-carrusel:focus {
+    background: #e50914;
+    border-color: #e50914;
 }
 
-/* Atenúa el control del carrusel cuando no quedan elementos en esa dirección. */
+
 .boton-carrusel:disabled {
     opacity: 0.35;
     cursor: default;
 }
 
-/* Da jerarquía al título de cada fila. */
+
 .seccion-catalogo h2 {
     margin: 0 0 12px;
     font-size: 21px;
 }
 
-/* Muestra cinco carteles y permite desplazarse horizontalmente por la fila. */
+
 .rejilla-contenidos {
-    display: grid;
-    grid-auto-columns: calc((100% - 64px) / 5);
-    grid-auto-flow: column;
-    grid-template-columns: none;
-    gap: 16px;
+    display: flex;
     overflow-x: auto;
     padding: 2px 2px 12px;
-    scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
-    scrollbar-color: #555 #181818;
-    scrollbar-width: thin;
 }
 
-.rejilla-contenidos > .tarjeta-contenido {
-    scroll-snap-align: start;
-}
 
-/* Mantiene alineados el cartel y el título de cada contenido. */
 .tarjeta-contenido {
-    min-width: 0;
+    flex: 0 0 18.5%;
+    margin-right: 1.5%;
 }
 
-/* Crea carteles decorativos con CSS, sin necesitar imágenes externas. */
-/* Construye el espacio visual de cada cartel y permite animarlo al pasar el cursor. */
+
+
 .arte-cartel {
     position: relative;
     overflow: hidden;
-    aspect-ratio: 2 / 3;
+    height: 420px;
     border-radius: 6px;
-    box-shadow: 0 4px 14px #0008;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
     transition: transform 0.2s ease;
 }
 
-/* Añade un degradado oscuro en la parte inferior para mejorar la lectura del texto. */
+
 .arte-cartel::after {
     position: absolute;
-    inset: 45% 0 0;
-    background: linear-gradient(transparent, #000b);
+    top: 45%;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
     content: "";
 }
 
-/* Amplía ligeramente el cartel para señalar la tarjeta enfocada con el cursor. */
+
 .tarjeta-contenido:hover .arte-cartel {
     transform: scale(1.04);
 }
 
-/* Cada clase de cartel aporta una combinación de colores distinta mediante un degradado. */
+
 .cartel-1 { background: linear-gradient(145deg, #f05a4f, #24133d 75%); }
 .cartel-2 { background: linear-gradient(145deg, #f2b84b, #18385c 75%); }
 .cartel-3 { background: linear-gradient(145deg, #6d79d9, #101321 75%); }
@@ -135,33 +131,37 @@
 .cartel-24 { background: linear-gradient(145deg, #5e87c7, #1d2141); }
 .cartel-25 { background: linear-gradient(145deg, #9a659e, #30172f); }
 
-/* Mantiene los nombres de las obras legibles bajo sus carteles. */
+
 .tarjeta-contenido h3 {
     margin: 8px 0 0;
     font-size: 15px;
     font-weight: normal;
 }
 
-/* Reduce los espacios entre elementos en pantallas medianas. */
+
 @media (max-width: 900px) {
     .menu-domiflix {
-        gap: 20px;
+        min-height: 72px;
     }
 
-    .enlaces {
-        gap: 12px;
+    .menu-domiflix > * {
+        margin-right: 14px;
     }
 
-    .rejilla-contenidos {
-        grid-auto-columns: calc((100% - 24px) / 3);
+    .tarjeta-contenido {
+        flex-basis: 32%;
+        margin-right: 1.3%;
+    }
+
+    .arte-cartel {
+        height: 350px;
     }
 }
 
-/* Cambia la cabecera a una versión compacta en pantallas pequeñas. */
+
 @media (max-width: 1100px) {
     .menu-domiflix {
         min-height: 68px;
-        gap: 16px;
     }
 
     .logotipo img {
@@ -176,17 +176,17 @@
         display: block;
     }
 
-    .perfil {
-        gap: 0;
-    }
-
 }
 
 @media (max-width: 480px) {
-    /* En móviles muestra dos carteles por fila y reduce el espacio entre ellos. */
-    .rejilla-contenidos {
-        grid-auto-columns: calc((100% - 12px) / 2);
-        gap: 12px;
+
+    .tarjeta-contenido {
+        flex-basis: 48%;
+        margin-right: 2%;
+    }
+
+    .arte-cartel {
+        height: 260px;
     }
 
     .titulo-catalogo {
@@ -195,44 +195,43 @@
 }
 
 @media (min-width: 2000px) {
-    /* Aumenta tipografía, controles y espacios para aprovechar pantallas muy grandes. */
+
     body {
-        font-size: clamp(18px, 0.55vw, 22px);
+        font-size: 20px;
     }
 
     .menu-domiflix {
-        min-height: clamp(100px, 5vw, 144px);
-        gap: clamp(24px, 2vw, 56px);
-        padding-inline: clamp(64px, 5vw, 160px);
+        min-height: 110px;
+        padding-left: 5%;
+        padding-right: 5%;
     }
 
     .logotipo img {
-        width: clamp(140px, 5vw, 190px);
+        width: 160px;
     }
 
-    .enlaces {
-        gap: clamp(18px, 1.1vw, 34px);
+    .enlaces li {
+        margin-right: 24px;
     }
 
     .enlaces a,
     .perfil {
-        font-size: clamp(18px, 0.6vw, 24px);
+        font-size: 22px;
     }
 
     .herramientas {
-        gap: clamp(14px, 0.8vw, 24px);
         margin-left: auto;
     }
 
     .boton-icono svg {
-        width: clamp(26px, 1.1vw, 36px);
-        height: clamp(26px, 1.1vw, 36px);
+        width: 32px;
+        height: 32px;
     }
 
     .buscador input,
     .filtros-buscador {
         top: 48px;
-        width: clamp(260px, 12vw, 380px);
+        width: 320px;
     }
 
     .filtros-buscador select {
@@ -245,8 +244,8 @@
     }
 
     .avatar {
-        width: clamp(40px, 1.7vw, 56px);
-        height: clamp(40px, 1.7vw, 56px);
+        width: 48px;
+        height: 48px;
     }
 
     .flecha {
@@ -261,9 +260,12 @@
 
     .opciones-perfil a,
     .opciones-idioma button {
-        gap: 14px;
         padding: 12px 16px;
         font-size: 18px;
+    }
+
+    .opciones-perfil a .avatar {
+        margin-right: 14px;
     }
 
     .nombre-opcion-perfil {
@@ -277,12 +279,12 @@
     .catalogo-principal {
         width: 100%;
         max-width: 2800px;
-        padding: 32px clamp(48px, 4vw, 112px) 80px;
+        padding: 32px 5% 80px;
     }
 
     .titulo-catalogo {
         margin-bottom: 32px;
-        font-size: clamp(38px, 1.5vw, 56px);
+        font-size: 48px;
     }
 
     .seccion-catalogo {
@@ -291,27 +293,34 @@
 
     .seccion-catalogo h2 {
         margin-bottom: 18px;
-        font-size: clamp(26px, 1vw, 36px);
+        font-size: 32px;
     }
 
     .rejilla-contenidos {
-        grid-auto-columns: calc((100% - 80px) / 5);
-        gap: 20px;
         padding-bottom: 16px;
     }
 
+    .tarjeta-contenido {
+        flex-basis: 18.5%;
+        margin-right: 1.5%;
+    }
+
     .arte-cartel {
+        height: 480px;
         border-radius: 10px;
     }
 
     .tarjeta-contenido h3 {
         margin-top: 12px;
-        font-size: clamp(18px, 0.7vw, 24px);
+        font-size: 21px;
     }
 
     .controles-carrusel {
-        gap: 12px;
         margin-bottom: 14px;
+    }
+
+    .controles-carrusel button {
+        margin-left: 12px;
     }
 
     .boton-carrusel {
