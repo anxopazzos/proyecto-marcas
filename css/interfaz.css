@@ -189,6 +189,11 @@ body:not([data-perfil]) .listas-perfil[data-perfil-lista="anxo"] {
     margin-right: 8px;
 }
 
+.nombre-perfil-activo {
+    margin-right: 8px;
+    font-size: 14px;
+}
+
 
 .selector-perfil {
     position: relative;
