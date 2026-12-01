@@ -141,13 +141,13 @@
 .cartel-24 { background: linear-gradient(145deg, #5e87c7, #1d2141); }
 .cartel-25 { background: linear-gradient(145deg, #9a659e, #30172f); }
 
-.tarjeta-contenido:has(h3[data-traduccion="serie.stranger-things"]) .arte-cartel { background-image: url("../imagenes/stranger%20things.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.wednesday"]) .arte-cartel { background-image: url("../imagenes/miercoles.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-crown"]) .arte-cartel { background-image: url("../imagenes/the%20crown.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel { background-image: url("../imagenes/dark.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel { background-image: url("../imagenes/the%20witcher.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-last-of-us"]) .arte-cartel { background-image: url("../imagenes/the%20last%20of%20us.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-bear"]) .arte-cartel { background-image: url("../imagenes/the%20bear.png"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.stranger-things"]) .arte-cartel { background-image: url("../imagenes/series/stranger-things.png"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.wednesday"]) .arte-cartel { background-image: url("../imagenes/series/wednesday.png"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-crown"]) .arte-cartel { background-image: url("../imagenes/series/the-crown.png"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel { background-image: url("../imagenes/series/dark.png"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel { background-image: url("../imagenes/series/the-witcher.png"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-last-of-us"]) .arte-cartel { background-image: url("../imagenes/series/the-last-of-us.png"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-bear"]) .arte-cartel { background-image: url("../imagenes/series/the-bear.png"); }
 
 .tarjeta-contenido:has(h3[data-traduccion^="serie."]) .arte-cartel {
     background-position: center;
@@ -172,11 +172,11 @@
 }
 
 .tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel::before {
-    background-image: url("../imagenes/dark.png");
+    background-image: url("../imagenes/series/dark.png");
 }
 
 .tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel::before {
-    background-image: url("../imagenes/the%20witcher.png");
+    background-image: url("../imagenes/series/the-witcher.png");
 }
 
 .tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel::after,
@@ -188,11 +188,11 @@
 }
 
 .tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel::after {
-    background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.7)), url("../imagenes/dark.png");
+    background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.7)), url("../imagenes/series/dark.png");
 }
 
 .tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel::after {
-    background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.7)), url("../imagenes/the%20witcher.png");
+    background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.7)), url("../imagenes/series/the-witcher.png");
 }
 
 
@@ -202,34 +202,34 @@
     font-weight: normal;
 }
 
-.tarjeta-contenido:has(h3[data-traduccion="serie.money-heist"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/376/940830.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.squid-game"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/576/1440521.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.lupin"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/646/1617244.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.black-mirror"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/564/1411764.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.night-agent"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/614/1536331.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.mindhunter"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/501/1253490.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-sinner"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/365/914978.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.bridgerton"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/614/1535959.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.one-piece"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/504/1262497.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.avatar"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/633/1582667.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.queens-gambit"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/510/1275203.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.gentlemen"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/641/1603070.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.succession"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/453/1134275.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.ozark"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/398/996611.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.house-of-the-dragon"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/627/1568449.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-wheel-of-time"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/564/1411765.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.shadow-and-bone"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/447/1118982.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-sandman"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/423/1059631.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-100"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/477/1194981.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-rings-of-power"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/650/1627263.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.umbrella-academy"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/529/1324589.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.breaking-bad"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/501/1253519.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.better-call-saul"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/501/1253515.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.peaky-blinders"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/48/122213.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-boys"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/619/1547768.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-office"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/481/1204342.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.friends"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/41/104565.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.brooklyn-nine-nine"]) .arte-cartel { background-image: url("https://static.tvmaze.com/uploads/images/medium_portrait/402/1007484.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.money-heist"]) .arte-cartel { background-image: url("../imagenes/series/money-heist.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.squid-game"]) .arte-cartel { background-image: url("../imagenes/series/squid-game.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.lupin"]) .arte-cartel { background-image: url("../imagenes/series/lupin.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.black-mirror"]) .arte-cartel { background-image: url("../imagenes/series/black-mirror.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.night-agent"]) .arte-cartel { background-image: url("../imagenes/series/night-agent.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.mindhunter"]) .arte-cartel { background-image: url("../imagenes/series/mindhunter.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-sinner"]) .arte-cartel { background-image: url("../imagenes/series/the-sinner.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.bridgerton"]) .arte-cartel { background-image: url("../imagenes/series/bridgerton.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.one-piece"]) .arte-cartel { background-image: url("../imagenes/series/one-piece.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.avatar"]) .arte-cartel { background-image: url("../imagenes/series/avatar-last-airbender.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.queens-gambit"]) .arte-cartel { background-image: url("../imagenes/series/queens-gambit.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.gentlemen"]) .arte-cartel { background-image: url("../imagenes/series/the-gentlemen.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.succession"]) .arte-cartel { background-image: url("../imagenes/series/succession.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.ozark"]) .arte-cartel { background-image: url("../imagenes/series/ozark.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.house-of-the-dragon"]) .arte-cartel { background-image: url("../imagenes/series/house-of-the-dragon.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-wheel-of-time"]) .arte-cartel { background-image: url("../imagenes/series/wheel-of-time.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.shadow-and-bone"]) .arte-cartel { background-image: url("../imagenes/series/shadow-and-bone.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-sandman"]) .arte-cartel { background-image: url("../imagenes/series/sandman.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-100"]) .arte-cartel { background-image: url("../imagenes/series/the-100.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-rings-of-power"]) .arte-cartel { background-image: url("../imagenes/series/rings-of-power.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.umbrella-academy"]) .arte-cartel { background-image: url("../imagenes/series/umbrella-academy.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.breaking-bad"]) .arte-cartel { background-image: url("../imagenes/series/breaking-bad.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.better-call-saul"]) .arte-cartel { background-image: url("../imagenes/series/better-call-saul.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.peaky-blinders"]) .arte-cartel { background-image: url("../imagenes/series/peaky-blinders.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-boys"]) .arte-cartel { background-image: url("../imagenes/series/the-boys.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.the-office"]) .arte-cartel { background-image: url("../imagenes/series/the-office.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.friends"]) .arte-cartel { background-image: url("../imagenes/series/friends.jpg"); }
+.tarjeta-contenido:has(h3[data-traduccion="serie.brooklyn-nine-nine"]) .arte-cartel { background-image: url("../imagenes/series/brooklyn-nine-nine.jpg"); }
 
 .atribucion-imagenes {
     max-width: 1600px;
