@@ -1,12 +1,16 @@
 :root {
-    --app-background: #111;
-    --app-surface: #181818;
-    --app-surface-raised: #222;
-    --app-border: #333;
+    --app-background: #172941;
+    --app-background-image:
+        radial-gradient(ellipse at 12% 18%, rgb(255 38 56 / 34%), transparent 42%),
+        radial-gradient(ellipse at 88% 78%, rgb(22 168 255 / 36%), transparent 42%),
+        linear-gradient(135deg, #39141f, #1a2c46 53%, #0e3456);
+    --app-surface: #20344e;
+    --app-surface-raised: #2c405b;
+    --app-border: #415675;
     --app-text: #fff;
     --app-text-muted: #ddd;
     --app-muted: #ccc;
-    --app-brand: #e50914;
+    --app-brand: #fe2b34;
     --app-control-border: #777;
     --app-header-gutter: 5%;
     --app-header-gap: 20px;
@@ -23,7 +27,11 @@
 
 body {
     margin: 0;
-    background: var(--app-background);
+    background-color: var(--app-background);
+    background-image: var(--app-background-image);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
     color: var(--app-text);
     font-family: Arial, sans-serif;
 }
@@ -424,7 +432,7 @@ summary::-webkit-details-marker {
     scrollbar-width: thin;
 }
 
-.rejilla-contenidos > .tarjeta-contenido {
+.rejilla-contenidos>.tarjeta-contenido {
     scroll-snap-align: start;
 }
 
@@ -454,31 +462,6 @@ summary::-webkit-details-marker {
     transform: scale(1.04);
 }
 
-.cartel-1 { background: linear-gradient(145deg, #f05a4f, #24133d 75%); }
-.cartel-2 { background: linear-gradient(145deg, #f2b84b, #18385c 75%); }
-.cartel-3 { background: linear-gradient(145deg, #6d79d9, #101321 75%); }
-.cartel-4 { background: linear-gradient(145deg, #42bfd0, #17304d 75%); }
-.cartel-5 { background: linear-gradient(145deg, #99b65a, #3c194d 75%); }
-.cartel-6 { background: linear-gradient(145deg, #bd3345, #28102d 75%); }
-.cartel-7 { background: linear-gradient(145deg, #e1a95b, #3e2747 75%); }
-.cartel-8 { background: linear-gradient(145deg, #5cbb9a, #122b44 75%); }
-.cartel-9 { background: linear-gradient(145deg, #6676bd, #24202f 75%); }
-.cartel-10 { background: linear-gradient(145deg, #d77f9d, #34213f 75%); }
-.cartel-11 { background: linear-gradient(145deg, #347e9a, #081d36 75%); }
-.cartel-12 { background: linear-gradient(145deg, #a4a657, #403021 75%); }
-.cartel-13 { background: linear-gradient(145deg, #d06545, #26173d 75%); }
-.cartel-14 { background: linear-gradient(145deg, #6b74a9, #171828 75%); }
-.cartel-15 { background: linear-gradient(145deg, #9f537d, #1d294a 75%); }
-.cartel-16 { background: linear-gradient(145deg, #e0a34a, #542d3d); }
-.cartel-17 { background: linear-gradient(145deg, #4d93be, #182947); }
-.cartel-18 { background: linear-gradient(145deg, #b34f65, #35162b); }
-.cartel-19 { background: linear-gradient(145deg, #74b58a, #17372e); }
-.cartel-20 { background: linear-gradient(145deg, #7e73bd, #21183e); }
-.cartel-21 { background: linear-gradient(145deg, #c85d42, #381e36); }
-.cartel-22 { background: linear-gradient(145deg, #63a8a1, #15364a); }
-.cartel-23 { background: linear-gradient(145deg, #d79a43, #4a2935); }
-.cartel-24 { background: linear-gradient(145deg, #5e87c7, #1d2141); }
-.cartel-25 { background: linear-gradient(145deg, #9a659e, #30172f); }
 
 
 .tarjeta-contenido h3 {

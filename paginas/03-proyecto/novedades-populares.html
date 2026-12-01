@@ -4,18 +4,19 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="../../imagenes/domiflix-logo.png">
+    <link rel="icon" type="image/svg+xml" href="../../imgDomiflix-Logo/domiflix-favicon.svg">
     <link rel="stylesheet" href="../../css/paginas/novedades-populares.css">
     <script src="../../js/perfil.js" defer></script>
     <script src="../../js/idioma.js" defer></script>
     <script src="../../js/filtros.js" defer></script>
+    <script src="../../js/reproductor.js" defer></script>
     <title>Novedades populares</title>
 </head>
 <body>
 
     <header class="menu-domiflix" aria-label="Menú principal de Domiflix">
 
-        <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imagenes/domiflix-logo.svg" alt="DOMIFLIX"></a>
+        <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imgDomiflix-Logo/domiflix-logo.svg" alt="DOMIFLIX"></a>
 
         <nav class="enlaces-escritorio" aria-label="Navegación principal">
             <ul class="enlaces">
@@ -69,31 +70,31 @@
         <section class="seccion-catalogo" aria-labelledby="fila-novedades-uno">
             <h2 id="fila-novedades-uno" data-traduccion="row.news.one">Añadido recientemente</h2>
             <div class="rejilla-contenidos">
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-1" aria-hidden="true"></div><h3 data-traduccion="serie.wednesday">Wednesday</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-2" aria-hidden="true"></div><h3 data-traduccion="serie.one-piece">ONE PIECE</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-3"><img src="../../imagenes/peliculas/extraction.jpg" alt="Extraction" loading="lazy"></div><h3 data-traduccion="title.neon-city">Extraction</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-4"><img src="../../imagenes/peliculas/damsel.jpg" alt="Portada de Damsel" loading="lazy"></div><h3 data-traduccion="title.glass-garden">Damsel</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-5" aria-hidden="true"></div><h3 data-traduccion="serie.gentlemen">The Gentlemen</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-wednesday" aria-hidden="true"></div><h3 data-traduccion="serie.wednesday">Wednesday</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-one-piece" aria-hidden="true"></div><h3 data-traduccion="serie.one-piece">ONE PIECE</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/extraction.jpg" alt="Extraction" loading="lazy"></div><h3 data-traduccion="title.neon-city">Extraction</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/damsel.jpg" alt="Portada de Damsel" loading="lazy"></div><h3 data-traduccion="title.glass-garden">Damsel</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-gentlemen" aria-hidden="true"></div><h3 data-traduccion="serie.gentlemen">The Gentlemen</h3></article>
             </div>
         </section>
         <section class="seccion-catalogo" aria-labelledby="fila-novedades-dos">
             <h2 id="fila-novedades-dos" data-traduccion="row.news.two">Más populares</h2>
             <div class="rejilla-contenidos">
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-6" aria-hidden="true"></div><h3 data-traduccion="serie.stranger-things">Stranger Things</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-7" aria-hidden="true"></div><h3 data-traduccion="serie.squid-game">Squid Game</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-8"><img src="../../imagenes/peliculas/don-t-look-up.jpg" alt="Don&#39;t Look Up" loading="lazy"></div><h3 data-traduccion="title.lost-kingdom">Don't Look Up</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-9"><img src="../../imagenes/peliculas/society-of-the-snow.jpg" alt="Society of the Snow" loading="lazy"></div><h3 data-traduccion="title.final-signal">Society of the Snow</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-10" aria-hidden="true"></div><h3 data-traduccion="serie.bridgerton">Bridgerton</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-stranger-things" aria-hidden="true"></div><h3 data-traduccion="serie.stranger-things">Stranger Things</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-squid-game" aria-hidden="true"></div><h3 data-traduccion="serie.squid-game">Squid Game</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/don-t-look-up.jpg" alt="Don&#39;t Look Up" loading="lazy"></div><h3 data-traduccion="title.lost-kingdom">Don't Look Up</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/society-of-the-snow.jpg" alt="Society of the Snow" loading="lazy"></div><h3 data-traduccion="title.final-signal">Society of the Snow</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-bridgerton" aria-hidden="true"></div><h3 data-traduccion="serie.bridgerton">Bridgerton</h3></article>
             </div>
         </section>
         <section class="seccion-catalogo" aria-labelledby="fila-novedades-tres">
             <h2 id="fila-novedades-tres" data-traduccion="row.news.three">Próximamente</h2>
             <div class="rejilla-contenidos">
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-11" aria-hidden="true"></div><h3 data-traduccion="serie.the-witcher">The Witcher</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-12"><img src="../../imagenes/peliculas/the-power-of-the-dog.jpg" alt="The Power of the Dog" loading="lazy"></div><h3 data-traduccion="title.northern-route">The Power of the Dog</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-13" aria-hidden="true"></div><h3 data-traduccion="serie.night-agent">The Night Agent</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-14"><img src="../../imagenes/peliculas/nimona.png" alt="Portada de Nimona" loading="lazy"></div><h3 data-traduccion="title.wild-night">Nimona</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-15"><img src="../../imagenes/peliculas/guillermo-del-toro-s-pinocchio.jpg" alt="Guillermo del Toro&#39;s Pinocchio" loading="lazy"></div><h3 data-traduccion="title.time-traveler">Guillermo del Toro's Pinocchio</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-the-witcher" aria-hidden="true"></div><h3 data-traduccion="serie.the-witcher">The Witcher</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-power-of-the-dog.jpg" alt="The Power of the Dog" loading="lazy"></div><h3 data-traduccion="title.northern-route">The Power of the Dog</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-night-agent" aria-hidden="true"></div><h3 data-traduccion="serie.night-agent">The Night Agent</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/nimona.png" alt="Portada de Nimona" loading="lazy"></div><h3 data-traduccion="title.wild-night">Nimona</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/guillermo-del-toro-s-pinocchio.jpg" alt="Guillermo del Toro&#39;s Pinocchio" loading="lazy"></div><h3 data-traduccion="title.time-traveler">Guillermo del Toro's Pinocchio</h3></article>
             </div>
         </section>
     </main>

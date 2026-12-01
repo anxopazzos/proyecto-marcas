@@ -4,18 +4,19 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="../../imagenes/domiflix-logo.png">
+    <link rel="icon" type="image/svg+xml" href="../../imgDomiflix-Logo/domiflix-favicon.svg">
     <link rel="stylesheet" href="../../css/paginas/mi-lista.css">
     <script src="../../js/perfil.js" defer></script>
     <script src="../../js/idioma.js" defer></script>
     <script src="../../js/filtros.js" defer></script>
+    <script src="../../js/reproductor.js" defer></script>
     <title>Mi lista</title>
 </head>
 <body>
 
     <header class="menu-domiflix" aria-label="Menú principal de Domiflix">
 
-        <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imagenes/domiflix-logo.svg" alt="DOMIFLIX"></a>
+        <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imgDomiflix-Logo/domiflix-logo.svg" alt="DOMIFLIX"></a>
 
         <nav class="enlaces-escritorio" aria-label="Navegación principal"><ul class="enlaces">
             <li><a href="inicio.html">Inicio</a></li><li><a href="series.html">Series</a></li><li><a href="peliculas.html">Películas</a></li>
@@ -67,18 +68,18 @@
             <section class="seccion-catalogo" aria-labelledby="fila-anxo-peliculas">
                 <h2 id="fila-anxo-peliculas" data-traduccion="row.list.one">Películas guardadas</h2>
                 <div class="rejilla-contenidos">
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-1"><img src="../../imagenes/peliculas/extraction.jpg" alt="Extraction" loading="lazy"></div><h3 data-traduccion="title.neon-city">Extraction</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-2"><img src="../../imagenes/peliculas/the-gray-man.jpg" alt="The Gray Man" loading="lazy"></div><h3 data-traduccion="title.last-lighthouse">The Gray Man</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-3"><img src="../../imagenes/peliculas/the-old-guard.png" alt="The Old Guard" loading="lazy"></div><h3 data-traduccion="title.hidden-code">The Old Guard</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/extraction.jpg" alt="Extraction" loading="lazy"></div><h3 data-traduccion="title.neon-city">Extraction</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-gray-man.jpg" alt="The Gray Man" loading="lazy"></div><h3 data-traduccion="title.last-lighthouse">The Gray Man</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-old-guard.png" alt="The Old Guard" loading="lazy"></div><h3 data-traduccion="title.hidden-code">The Old Guard</h3></article>
                 </div>
             </section>
 
             <section class="seccion-catalogo" aria-labelledby="fila-anxo-series">
                 <h2 id="fila-anxo-series" data-traduccion="row.list.two">Series guardadas</h2>
                 <div class="rejilla-contenidos">
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-4" aria-hidden="true"></div><h3 data-traduccion="serie.stranger-things">Stranger Things</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-5" aria-hidden="true"></div><h3 data-traduccion="serie.wednesday">Wednesday</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-6" aria-hidden="true"></div><h3 data-traduccion="serie.the-crown">The Crown</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-stranger-things" aria-hidden="true"></div><h3 data-traduccion="serie.stranger-things">Stranger Things</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-wednesday" aria-hidden="true"></div><h3 data-traduccion="serie.wednesday">Wednesday</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-the-crown" aria-hidden="true"></div><h3 data-traduccion="serie.the-crown">The Crown</h3></article>
                 </div>
             </section>
         </div>
@@ -88,18 +89,18 @@
             <section class="seccion-catalogo" aria-labelledby="fila-diego-peliculas">
                 <h2 id="fila-diego-peliculas" data-traduccion="row.list.one">Películas guardadas</h2>
                 <div class="rejilla-contenidos">
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-7"><img src="../../imagenes/peliculas/extraction-2.jpg" alt="Extraction 2" loading="lazy"></div><h3 data-traduccion="title.extraction-2">Extraction 2</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-8"><img src="../../imagenes/peliculas/army-of-the-dead.png" alt="Army of the Dead" loading="lazy"></div><h3 data-traduccion="title.army-of-the-dead">Army of the Dead</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-9"><img src="../../imagenes/peliculas/the-killer.jpg" alt="The Killer" loading="lazy"></div><h3 data-traduccion="title.the-killer">The Killer</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/extraction-2.jpg" alt="Extraction 2" loading="lazy"></div><h3 data-traduccion="title.extraction-2">Extraction 2</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/army-of-the-dead.png" alt="Army of the Dead" loading="lazy"></div><h3 data-traduccion="title.army-of-the-dead">Army of the Dead</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-killer.jpg" alt="The Killer" loading="lazy"></div><h3 data-traduccion="title.the-killer">The Killer</h3></article>
                 </div>
             </section>
 
             <section class="seccion-catalogo" aria-labelledby="fila-diego-series">
                 <h2 id="fila-diego-series" data-traduccion="row.list.two">Series guardadas</h2>
                 <div class="rejilla-contenidos">
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-10" aria-hidden="true"></div><h3 data-traduccion="serie.money-heist">Money Heist</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-11" aria-hidden="true"></div><h3 data-traduccion="serie.bridgerton">Bridgerton</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-12" aria-hidden="true"></div><h3 data-traduccion="serie.mindhunter">Mindhunter</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-money-heist" aria-hidden="true"></div><h3 data-traduccion="serie.money-heist">Money Heist</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-bridgerton" aria-hidden="true"></div><h3 data-traduccion="serie.bridgerton">Bridgerton</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-mindhunter" aria-hidden="true"></div><h3 data-traduccion="serie.mindhunter">Mindhunter</h3></article>
                 </div>
             </section>
         </div>
@@ -109,18 +110,18 @@
             <section class="seccion-catalogo" aria-labelledby="fila-bampe-peliculas">
                 <h2 id="fila-bampe-peliculas" data-traduccion="row.list.one">Películas guardadas</h2>
                 <div class="rejilla-contenidos">
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-13"><img src="../../imagenes/peliculas/damsel.jpg" alt="Portada de Damsel" loading="lazy"></div><h3 data-traduccion="title.glass-garden">Damsel</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-14"><img src="../../imagenes/peliculas/roma.jpg" alt="Roma" loading="lazy"></div><h3 data-traduccion="title.roma">Roma</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-15"><img src="../../imagenes/peliculas/the-platform.jpg" alt="The Platform" loading="lazy"></div><h3 data-traduccion="title.the-platform">The Platform</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/damsel.jpg" alt="Portada de Damsel" loading="lazy"></div><h3 data-traduccion="title.glass-garden">Damsel</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/roma.jpg" alt="Roma" loading="lazy"></div><h3 data-traduccion="title.roma">Roma</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-platform.jpg" alt="The Platform" loading="lazy"></div><h3 data-traduccion="title.the-platform">The Platform</h3></article>
                 </div>
             </section>
 
             <section class="seccion-catalogo" aria-labelledby="fila-bampe-series">
                 <h2 id="fila-bampe-series" data-traduccion="row.list.two">Series guardadas</h2>
                 <div class="rejilla-contenidos">
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-16" aria-hidden="true"></div><h3 data-traduccion="serie.dark">Dark</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-17" aria-hidden="true"></div><h3 data-traduccion="serie.lupin">Lupin</h3></article>
-                    <article class="tarjeta-contenido"><div class="arte-cartel cartel-18" aria-hidden="true"></div><h3 data-traduccion="serie.umbrella-academy">The Umbrella Academy</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-dark" aria-hidden="true"></div><h3 data-traduccion="serie.dark">Dark</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-lupin" aria-hidden="true"></div><h3 data-traduccion="serie.lupin">Lupin</h3></article>
+                    <article class="tarjeta-contenido"><div class="arte-cartel serie-umbrella-academy" aria-hidden="true"></div><h3 data-traduccion="serie.umbrella-academy">The Umbrella Academy</h3></article>
                 </div>
             </section>
         </div>

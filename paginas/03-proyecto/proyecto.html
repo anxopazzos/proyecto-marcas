@@ -4,20 +4,21 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#1d354f">
 
-    <link rel="icon" type="image/png" href="../../imagenes/domiflix-logo.png">
+    <link rel="icon" type="image/svg+xml" href="../../imgDomiflix-Logo/domiflix-favicon.svg">
     <title>Menú de Domiflix</title>
     <link rel="stylesheet" href="../../css/paginas/proyecto.css">
     <script src="../../js/perfil.js" defer></script>
     <script src="../../js/idioma.js" defer></script>
     <script src="../../js/filtros.js" defer></script>
+    <script src="../../js/reproductor.js" defer></script>
 </head>
 <body>
 
     <header class="menu-domiflix" aria-label="Menú principal de Domiflix">
 
-        <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imagenes/domiflix-logo.svg" alt="DOMIFLIX"></a>
+        <a class="logotipo" href="inicio.html" aria-label="Domiflix, inicio"><img src="../../imgDomiflix-Logo/domiflix-logo.svg" alt="DOMIFLIX"></a>
 
 
         <nav class="enlaces-escritorio" aria-label="Navegación principal">
@@ -111,31 +112,31 @@
         <section class="seccion-catalogo" aria-labelledby="fila-inicio-uno">
             <h2 id="fila-inicio-uno" data-traduccion="row.home.one">Sigue viendo</h2>
             <div class="rejilla-contenidos">
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-1" aria-hidden="true"></div><h3 data-traduccion="serie.stranger-things">Stranger Things</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-2" aria-hidden="true"></div><h3 data-traduccion="serie.wednesday">Wednesday</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-3" aria-hidden="true"></div><h3 data-traduccion="serie.the-crown">The Crown</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-4" aria-hidden="true"></div><h3 data-traduccion="serie.dark">Dark</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-5" aria-hidden="true"></div><h3 data-traduccion="serie.the-witcher">The Witcher</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-stranger-things" aria-hidden="true"></div><h3 data-traduccion="serie.stranger-things">Stranger Things</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-wednesday" aria-hidden="true"></div><h3 data-traduccion="serie.wednesday">Wednesday</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-the-crown" aria-hidden="true"></div><h3 data-traduccion="serie.the-crown">The Crown</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-dark" aria-hidden="true"></div><h3 data-traduccion="serie.dark">Dark</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-the-witcher" aria-hidden="true"></div><h3 data-traduccion="serie.the-witcher">The Witcher</h3></article>
             </div>
         </section>
         <section class="seccion-catalogo" aria-labelledby="fila-inicio-dos">
             <h2 id="fila-inicio-dos" data-traduccion="row.home.two">Recomendado para ti</h2>
             <div class="rejilla-contenidos">
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-6" aria-hidden="true"></div><h3 data-traduccion="title.red-moon">Luna roja</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-7" aria-hidden="true"></div><h3 data-traduccion="title.lost-kingdom">Reino perdido</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-8" aria-hidden="true"></div><h3 data-traduccion="title.final-signal">Señal final</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-9" aria-hidden="true"></div><h3 data-traduccion="title.northern-route">Ruta del norte</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-10" aria-hidden="true"></div><h3 data-traduccion="title.paper-stars">Estrellas de papel</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-irishman.jpg" alt="The Irishman" loading="lazy"></div><h3 data-traduccion="title.red-moon">Luna roja</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/don-t-look-up.jpg" alt="Don&#39;t Look Up" loading="lazy"></div><h3 data-traduccion="title.lost-kingdom">Reino perdido</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/society-of-the-snow.jpg" alt="Society of the Snow" loading="lazy"></div><h3 data-traduccion="title.final-signal">Señal final</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-power-of-the-dog.jpg" alt="The Power of the Dog" loading="lazy"></div><h3 data-traduccion="title.northern-route">Ruta del norte</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/the-trial-of-the-chicago-7.jpg" alt="The Trial of the Chicago 7" loading="lazy"></div><h3 data-traduccion="title.paper-stars">Estrellas de papel</h3></article>
             </div>
         </section>
         <section class="seccion-catalogo" aria-labelledby="fila-inicio-tres">
             <h2 id="fila-inicio-tres" data-traduccion="row.home.three">Tendencias en Domiflix</h2>
             <div class="rejilla-contenidos">
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-11" aria-hidden="true"></div><h3 data-traduccion="serie.money-heist">Money Heist</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-12" aria-hidden="true"></div><h3 data-traduccion="serie.squid-game">Squid Game</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-13" aria-hidden="true"></div><h3 data-traduccion="serie.lupin">Lupin</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-14"><img src="../../imagenes/peliculas/klaus.png" alt="Klaus" loading="lazy"></div><h3 data-traduccion="title.deep-ocean">Klaus</h3></article>
-                <article class="tarjeta-contenido"><div class="arte-cartel cartel-15" aria-hidden="true"></div><h3 data-traduccion="title.time-traveler">Viajero del tiempo</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-money-heist" aria-hidden="true"></div><h3 data-traduccion="serie.money-heist">Money Heist</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-squid-game" aria-hidden="true"></div><h3 data-traduccion="serie.squid-game">Squid Game</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel serie-lupin" aria-hidden="true"></div><h3 data-traduccion="serie.lupin">Lupin</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/klaus.png" alt="Klaus" loading="lazy"></div><h3 data-traduccion="title.deep-ocean">Klaus</h3></article>
+                <article class="tarjeta-contenido"><div class="arte-cartel "><img src="../../imagenes/peliculas/guillermo-del-toro-s-pinocchio.jpg" alt="Guillermo del Toro&#39;s Pinocchio" loading="lazy"></div><h3 data-traduccion="title.time-traveler">Viajero del tiempo</h3></article>
             </div>
         </section>
     </main>

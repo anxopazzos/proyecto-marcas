@@ -5,8 +5,16 @@
 
 
 body {
+    min-height: 100vh;
     margin: 0;
-    background: #111;
+    background-color: #172941;
+    background-image:
+        radial-gradient(ellipse at 12% 18%, rgb(255 38 56 / 34%), transparent 42%),
+        radial-gradient(ellipse at 88% 78%, rgb(22 168 255 / 36%), transparent 42%),
+        linear-gradient(135deg, #39141f, #1a2c46 53%, #0e3456);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
     color: #fff;
     font-family: Arial, sans-serif;
 }

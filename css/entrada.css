@@ -1,12 +1,16 @@
 
 :root {
-    --entry-background: #111;
+    --entry-background: #172941;
+    --entry-background-image:
+        radial-gradient(ellipse at 12% 18%, rgb(255 38 56 / 34%), transparent 42%),
+        radial-gradient(ellipse at 88% 78%, rgb(22 168 255 / 36%), transparent 42%),
+        linear-gradient(135deg, #39141f, #1a2c46 53%, #0e3456);
     --entry-text: #fff;
     --entry-muted: #ccc;
-    --entry-brand: #e50914;
+    --entry-brand: #fe2b34;
     --entry-border: #777;
     --entry-overlay: rgb(17 17 17 / 85%);
-    --entry-intro-background: #111;
+    --entry-intro-background: var(--entry-background);
     --entry-profile-diego: #0876a8;
     --entry-profile-bampe: #7042a8;
     --entry-initial-gap: 20px;
@@ -23,7 +27,11 @@ body {
     min-height: 100vh;
     margin: 0;
     color: var(--entry-text);
-    background: var(--entry-background);
+    background-color: var(--entry-background);
+    background-image: var(--entry-background-image);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
     font-family: Arial, sans-serif;
 }
 
@@ -67,15 +75,17 @@ body {
 
 
 .pagina-introduccion {
-    background: var(--entry-intro-background);
+    overflow: hidden;
+    background-color: var(--entry-intro-background);
+    background-image: var(--entry-background-image);
     animation: fundido-introduccion 0.7s ease both;
 }
-
 
 .logo-introduccion {
     display: block;
     width: min(480px, 88vw);
     height: auto;
+    transform-origin: center center;
     animation: crecer-logo 3.6s ease-in-out both;
 }
 

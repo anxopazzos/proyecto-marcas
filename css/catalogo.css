@@ -75,6 +75,12 @@
 .tarjeta-contenido {
     flex: 0 0 18.5%;
     margin-right: 1.5%;
+    cursor: pointer;
+}
+
+.tarjeta-contenido:focus-visible {
+    outline: 3px solid #16a8ff;
+    outline-offset: 4px;
 }
 
 
@@ -82,9 +88,13 @@
 .arte-cartel {
     position: relative;
     overflow: hidden;
-    height: 420px;
+    height: auto;
+    aspect-ratio: 2 / 3;
     border-radius: 6px;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
     transition: transform 0.2s ease;
 }
 
@@ -114,87 +124,61 @@
     transform: scale(1.04);
 }
 
+.serie-stranger-things { background-image: url("../imagenes/series/stranger-things.png"); }
+.serie-wednesday { background-image: url("../imagenes/series/wednesday.png"); }
+.serie-the-crown { background-image: url("../imagenes/series/the-crown.png"); }
+.serie-dark { background-image: url("../imagenes/series/dark.png"); }
+.serie-the-witcher { background-image: url("../imagenes/series/the-witcher.png"); }
+.serie-the-last-of-us { background-image: url("../imagenes/series/the-last-of-us.png"); }
+.serie-the-bear { background-image: url("../imagenes/series/the-bear.png"); }
+.serie-money-heist { background-image: url("../imagenes/series/money-heist.jpg"); }
+.serie-squid-game { background-image: url("../imagenes/series/squid-game.jpg"); }
+.serie-lupin { background-image: url("../imagenes/series/lupin.jpg"); }
+.serie-black-mirror { background-image: url("../imagenes/series/black-mirror.jpg"); }
+.serie-night-agent { background-image: url("../imagenes/series/night-agent.jpg"); }
+.serie-mindhunter { background-image: url("../imagenes/series/mindhunter.jpg"); }
+.serie-the-sinner { background-image: url("../imagenes/series/the-sinner.jpg"); }
+.serie-bridgerton { background-image: url("../imagenes/series/bridgerton.jpg"); }
+.serie-one-piece { background-image: url("../imagenes/series/one-piece.jpg"); }
+.serie-avatar { background-image: url("../imagenes/series/avatar-last-airbender.jpg"); }
+.serie-queens-gambit { background-image: url("../imagenes/series/queens-gambit.jpg"); }
+.serie-gentlemen { background-image: url("../imagenes/series/the-gentlemen.jpg"); }
+.serie-succession { background-image: url("../imagenes/series/succession.jpg"); }
+.serie-ozark { background-image: url("../imagenes/series/ozark.jpg"); }
+.serie-house-of-the-dragon { background-image: url("../imagenes/series/house-of-the-dragon.jpg"); }
+.serie-the-wheel-of-time { background-image: url("../imagenes/series/wheel-of-time.jpg"); }
+.serie-shadow-and-bone { background-image: url("../imagenes/series/shadow-and-bone.jpg"); }
+.serie-the-sandman { background-image: url("../imagenes/series/sandman.jpg"); }
+.serie-the-100 { background-image: url("../imagenes/series/the-100.jpg"); }
+.serie-the-rings-of-power { background-image: url("../imagenes/series/rings-of-power.jpg"); }
+.serie-umbrella-academy { background-image: url("../imagenes/series/umbrella-academy.jpg"); }
+.serie-breaking-bad { background-image: url("../imagenes/series/breaking-bad.jpg"); }
+.serie-better-call-saul { background-image: url("../imagenes/series/better-call-saul.jpg"); }
+.serie-peaky-blinders { background-image: url("../imagenes/series/peaky-blinders.jpg"); }
+.serie-the-boys { background-image: url("../imagenes/series/the-boys.jpg"); }
+.serie-the-office { background-image: url("../imagenes/series/the-office.jpg"); }
+.serie-friends { background-image: url("../imagenes/series/friends.jpg"); }
+.serie-brooklyn-nine-nine { background-image: url("../imagenes/series/brooklyn-nine-nine.jpg"); }
 
-.cartel-1 { background: linear-gradient(145deg, #f05a4f, #24133d 75%); }
-.cartel-2 { background: linear-gradient(145deg, #f2b84b, #18385c 75%); }
-.cartel-3 { background: linear-gradient(145deg, #6d79d9, #101321 75%); }
-.cartel-4 { background: linear-gradient(145deg, #42bfd0, #17304d 75%); }
-.cartel-5 { background: linear-gradient(145deg, #99b65a, #3c194d 75%); }
-.cartel-6 { background: linear-gradient(145deg, #bd3345, #28102d 75%); }
-.cartel-7 { background: linear-gradient(145deg, #e1a95b, #3e2747 75%); }
-.cartel-8 { background: linear-gradient(145deg, #5cbb9a, #122b44 75%); }
-.cartel-9 { background: linear-gradient(145deg, #6676bd, #24202f 75%); }
-.cartel-10 { background: linear-gradient(145deg, #d77f9d, #34213f 75%); }
-.cartel-11 { background: linear-gradient(145deg, #347e9a, #081d36 75%); }
-.cartel-12 { background: linear-gradient(145deg, #a4a657, #403021 75%); }
-.cartel-13 { background: linear-gradient(145deg, #d06545, #26173d 75%); }
-.cartel-14 { background: linear-gradient(145deg, #6b74a9, #171828 75%); }
-.cartel-15 { background: linear-gradient(145deg, #9f537d, #1d294a 75%); }
-.cartel-16 { background: linear-gradient(145deg, #e0a34a, #542d3d); }
-.cartel-17 { background: linear-gradient(145deg, #4d93be, #182947); }
-.cartel-18 { background: linear-gradient(145deg, #b34f65, #35162b); }
-.cartel-19 { background: linear-gradient(145deg, #74b58a, #17372e); }
-.cartel-20 { background: linear-gradient(145deg, #7e73bd, #21183e); }
-.cartel-21 { background: linear-gradient(145deg, #c85d42, #381e36); }
-.cartel-22 { background: linear-gradient(145deg, #63a8a1, #15364a); }
-.cartel-23 { background: linear-gradient(145deg, #d79a43, #4a2935); }
-.cartel-24 { background: linear-gradient(145deg, #5e87c7, #1d2141); }
-.cartel-25 { background: linear-gradient(145deg, #9a659e, #30172f); }
-
-.tarjeta-contenido:has(h3[data-traduccion="serie.stranger-things"]) .arte-cartel { background-image: url("../imagenes/series/stranger-things.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.wednesday"]) .arte-cartel { background-image: url("../imagenes/series/wednesday.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-crown"]) .arte-cartel { background-image: url("../imagenes/series/the-crown.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel { background-image: url("../imagenes/series/dark.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel { background-image: url("../imagenes/series/the-witcher.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-last-of-us"]) .arte-cartel { background-image: url("../imagenes/series/the-last-of-us.png"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-bear"]) .arte-cartel { background-image: url("../imagenes/series/the-bear.png"); }
-
-.tarjeta-contenido:has(h3[data-traduccion^="serie."]) .arte-cartel {
+.serie-stranger-things,
+.serie-wednesday,
+.serie-the-crown,
+.serie-dark,
+.serie-the-witcher,
+.serie-the-last-of-us,
+.serie-the-bear,
+[class^="serie-"] {
     background-position: center;
     background-size: cover;
 }
 
-.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel,
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel {
-    background-color: #111;
-    background-image: none;
+.serie-dark {
+    background-position: center 58%;
 }
 
-.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel::before,
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel::before {
-    position: absolute;
-    inset: -12px;
-    background-position: center;
-    background-size: cover;
-    content: "";
-    filter: blur(14px) brightness(0.45);
-    transform: scale(1.05);
+.serie-the-witcher {
+    background-position: center 42%;
 }
-
-.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel::before {
-    background-image: url("../imagenes/series/dark.png");
-}
-
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel::before {
-    background-image: url("../imagenes/series/the-witcher.png");
-}
-
-.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel::after,
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel::after {
-    top: 0;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: 100% 100%, contain;
-}
-
-.tarjeta-contenido:has(h3[data-traduccion="serie.dark"]) .arte-cartel::after {
-    background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.7)), url("../imagenes/series/dark.png");
-}
-
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-witcher"]) .arte-cartel::after {
-    background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.7)), url("../imagenes/series/the-witcher.png");
-}
-
 
 .tarjeta-contenido h3 {
     margin: 8px 0 0;
@@ -202,46 +186,23 @@
     font-weight: normal;
 }
 
-.tarjeta-contenido:has(h3[data-traduccion="serie.money-heist"]) .arte-cartel { background-image: url("../imagenes/series/money-heist.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.squid-game"]) .arte-cartel { background-image: url("../imagenes/series/squid-game.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.lupin"]) .arte-cartel { background-image: url("../imagenes/series/lupin.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.black-mirror"]) .arte-cartel { background-image: url("../imagenes/series/black-mirror.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.night-agent"]) .arte-cartel { background-image: url("../imagenes/series/night-agent.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.mindhunter"]) .arte-cartel { background-image: url("../imagenes/series/mindhunter.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-sinner"]) .arte-cartel { background-image: url("../imagenes/series/the-sinner.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.bridgerton"]) .arte-cartel { background-image: url("../imagenes/series/bridgerton.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.one-piece"]) .arte-cartel { background-image: url("../imagenes/series/one-piece.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.avatar"]) .arte-cartel { background-image: url("../imagenes/series/avatar-last-airbender.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.queens-gambit"]) .arte-cartel { background-image: url("../imagenes/series/queens-gambit.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.gentlemen"]) .arte-cartel { background-image: url("../imagenes/series/the-gentlemen.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.succession"]) .arte-cartel { background-image: url("../imagenes/series/succession.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.ozark"]) .arte-cartel { background-image: url("../imagenes/series/ozark.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.house-of-the-dragon"]) .arte-cartel { background-image: url("../imagenes/series/house-of-the-dragon.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-wheel-of-time"]) .arte-cartel { background-image: url("../imagenes/series/wheel-of-time.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.shadow-and-bone"]) .arte-cartel { background-image: url("../imagenes/series/shadow-and-bone.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-sandman"]) .arte-cartel { background-image: url("../imagenes/series/sandman.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-100"]) .arte-cartel { background-image: url("../imagenes/series/the-100.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-rings-of-power"]) .arte-cartel { background-image: url("../imagenes/series/rings-of-power.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.umbrella-academy"]) .arte-cartel { background-image: url("../imagenes/series/umbrella-academy.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.breaking-bad"]) .arte-cartel { background-image: url("../imagenes/series/breaking-bad.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.better-call-saul"]) .arte-cartel { background-image: url("../imagenes/series/better-call-saul.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.peaky-blinders"]) .arte-cartel { background-image: url("../imagenes/series/peaky-blinders.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-boys"]) .arte-cartel { background-image: url("../imagenes/series/the-boys.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.the-office"]) .arte-cartel { background-image: url("../imagenes/series/the-office.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.friends"]) .arte-cartel { background-image: url("../imagenes/series/friends.jpg"); }
-.tarjeta-contenido:has(h3[data-traduccion="serie.brooklyn-nine-nine"]) .arte-cartel { background-image: url("../imagenes/series/brooklyn-nine-nine.jpg"); }
-
 .atribucion-imagenes {
     max-width: 1600px;
-    margin: 0 auto;
-    padding: 0 4% 24px;
-    color: #aaa;
-    font-size: 12px;
+    margin: 20px auto 10px;
+    padding: 0 4% 14px;
+    color: #aab8c5;
+    font-size: 10px;
+    text-align: center;
 }
 
 .atribucion-imagenes a {
-    color: #ccc;
+    color: inherit;
     text-underline-offset: 2px;
+}
+
+.atribucion-imagenes a:hover,
+.atribucion-imagenes a:focus-visible {
+    color: #fff;
 }
 
 
