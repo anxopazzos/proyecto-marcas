@@ -84,7 +84,8 @@ if (buscador && campoBusqueda && filtroTipo && catalogo) {
     });
 }
 
-document.querySelectorAll(".seccion-catalogo").forEach((seccion, indice) => {
+if (!document.body.classList.contains("pagina-inicio")) {
+    document.querySelectorAll(".seccion-catalogo").forEach((seccion, indice) => {
     const fila = seccion.querySelector(".rejilla-contenidos");
     if (!fila) {
         return;
@@ -130,4 +131,5 @@ document.querySelectorAll(".seccion-catalogo").forEach((seccion, indice) => {
     fila.addEventListener("scroll", actualizarControles, { passive: true });
     window.addEventListener("resize", actualizarControles);
     actualizarControles();
-});
+    });
+}

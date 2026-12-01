@@ -75,6 +75,7 @@ body {
 
 
 .pagina-introduccion {
+    position: relative;
     overflow: hidden;
     background-color: var(--entry-intro-background);
     background-image: var(--entry-background-image);
@@ -82,9 +83,13 @@ body {
 }
 
 .logo-introduccion {
+    position: absolute;
+    top: 50%;
+    left: 50%;
     display: block;
     width: min(480px, 88vw);
     height: auto;
+    margin: 0;
     transform-origin: center center;
     animation: crecer-logo 3.6s ease-in-out both;
 }
@@ -294,22 +299,22 @@ body {
 
     0% {
         opacity: 0;
-        transform: scale(0.7);
+        transform: translate(-50%, -50%) scale(0.7);
     }
 
     18% {
         opacity: 1;
-        transform: scale(1);
+        transform: translate(-50%, -50%) scale(1);
     }
 
     58% {
         opacity: 1;
-        transform: scale(1);
+        transform: translate(-50%, -50%) scale(1);
     }
 
     100% {
         opacity: 0;
-        transform: scale(4);
+        transform: translate(-50%, -50%) scale(12);
     }
 }
 
@@ -346,28 +351,6 @@ body {
     to {
         opacity: 1;
         transform: translateY(0);
-    }
-}
-
-
-@view-transition {
-    navigation: auto;
-}
-
-
-::view-transition-old(root) {
-    animation: desaparecer 0.65s ease both;
-}
-
-
-::view-transition-new(root) {
-    animation: aparecer 0.65s ease both;
-}
-
-
-@keyframes desaparecer {
-    to {
-        opacity: 0;
     }
 }
 
@@ -449,14 +432,11 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
 
-    .enlace-logo-inicio img,
-    ::view-transition-old(root),
-    ::view-transition-new(root) {
+    .enlace-logo-inicio img {
         animation: none;
     }
 
     .pagina-introduccion {
-
         animation: fundido-introduccion 0.4s ease both;
     }
 
@@ -473,17 +453,29 @@ body {
     .enlace-logo-inicio img {
         transition: none;
     }
+
 }
 
 
 @keyframes crecer-logo-reducido {
 
-    0%,
-    100% {
+    0% {
         opacity: 0;
+        transform: translate(-50%, -50%) scale(0.7);
     }
-    18%,
+
+    18% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
     58% {
         opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(12);
     }
 }
