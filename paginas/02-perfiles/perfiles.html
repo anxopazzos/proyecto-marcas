@@ -7,6 +7,7 @@
     <title>Elige tu perfil - Domiflix</title>
     <link rel="icon" type="image/png" href="../../imagenes/domiflix-logo.png">
     <link rel="stylesheet" href="../../css/paginas/perfiles.css">
+    <script src="../../js/perfiles.js" defer></script>
 </head>
 <body class="pagina-perfiles">
 
@@ -20,7 +21,7 @@
             </a>
 
             <a class="enlace-perfil" href="../03-proyecto/proyecto.html#diego">
-                <span class="icono-perfil" aria-hidden="true">D</span>
+                <img class="foto-perfil" src="../../imagenes/Diego.png" alt="" aria-hidden="true">
                 <span>Diego</span>
             </a>
             <!-- Iván usa la imagen de Iago Aspas como foto de perfil. -->
@@ -28,7 +29,18 @@
                 <img class="foto-perfil" src="../../imagenes/ivan.jpg" alt="Iago Aspas" aria-hidden="true">
                 <span>Bampe</span>
             </a>
+            <button class="enlace-perfil boton-anadir-perfil" type="button" aria-controls="formulario-perfil" aria-expanded="false">
+                <span class="icono-anadir-perfil" aria-hidden="true">+</span>
+                <span>Añadir perfil</span>
+            </button>
         </nav>
+        <form class="formulario-perfil" id="formulario-perfil" hidden>
+            <label for="nombre-perfil">Nombre del perfil</label>
+            <input id="nombre-perfil" name="nombre" type="text" maxlength="24" autocomplete="off" required>
+            <button type="submit">Crear perfil</button>
+            <button class="cancelar-perfil" type="button">Cancelar</button>
+            <p class="error-perfil" role="alert" aria-live="polite"></p>
+        </form>
     </main>
 </body>
 </html>

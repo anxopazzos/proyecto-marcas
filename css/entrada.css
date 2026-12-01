@@ -95,6 +95,7 @@ body {
 
 .perfiles {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: var(--entry-profile-gap);
 }
@@ -105,6 +106,119 @@ body {
     color: var(--entry-muted);
     text-decoration: none;
     animation: aparecer-perfiles 0.7s ease both;
+}
+
+.perfil-creado {
+    position: relative;
+    width: 120px;
+}
+
+.perfil-creado .enlace-perfil {
+    display: block;
+    width: 100%;
+}
+
+.eliminar-perfil {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    display: grid;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 55%);
+    border-radius: 50%;
+    background: rgb(0 0 0 / 75%);
+    color: var(--entry-text);
+    font: inherit;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.eliminar-perfil:hover,
+.eliminar-perfil:focus-visible {
+    background: var(--entry-brand);
+}
+
+.boton-anadir-perfil {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.icono-anadir-perfil {
+    display: grid;
+    width: 100%;
+    aspect-ratio: 1;
+    margin-bottom: 8px;
+    place-items: center;
+    border-radius: 6px;
+    background: #333;
+    color: var(--entry-text);
+    font-size: 48px;
+}
+
+.boton-anadir-perfil:hover .icono-anadir-perfil,
+.boton-anadir-perfil:focus-visible .icono-anadir-perfil {
+    background: #555;
+}
+
+.formulario-perfil {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 480px;
+    margin: 28px auto 0;
+    text-align: left;
+}
+
+.formulario-perfil[hidden] {
+    display: none;
+}
+
+.formulario-perfil label,
+.error-perfil {
+    flex-basis: 100%;
+}
+
+.formulario-perfil input,
+.formulario-perfil button {
+    min-height: 40px;
+    padding: 8px 12px;
+    border: 1px solid var(--entry-border);
+    border-radius: 4px;
+    font: inherit;
+}
+
+.formulario-perfil input {
+    flex: 1;
+    min-width: 160px;
+    background: #222;
+    color: var(--entry-text);
+}
+
+.formulario-perfil button {
+    background: var(--entry-brand);
+    color: var(--entry-text);
+    cursor: pointer;
+}
+
+.formulario-perfil .cancelar-perfil {
+    background: transparent;
+}
+
+.error-perfil {
+    min-height: 1.2em;
+    margin: 0;
+    color: #ff8080;
 }
 
 .enlace-perfil:nth-child(2) {
@@ -138,6 +252,7 @@ body {
     margin-bottom: 8px;
     border-radius: 6px;
     object-fit: cover;
+    object-position: center 25%;
 }
 
 
@@ -255,6 +370,14 @@ body {
     .enlace-perfil {
         width: 90px;
     }
+
+    .perfil-creado {
+        width: 90px;
+    }
+
+    .formulario-perfil {
+        max-width: 300px;
+    }
 }
 
 
@@ -291,7 +414,17 @@ body {
         font-size: 22px;
     }
 
+    .perfil-creado {
+        width: clamp(180px, 9vw, 240px);
+    }
+
     .icono-perfil {
+        margin-bottom: 14px;
+        border-radius: 10px;
+        font-size: 80px;
+    }
+
+    .icono-anadir-perfil {
         margin-bottom: 14px;
         border-radius: 10px;
         font-size: 80px;
