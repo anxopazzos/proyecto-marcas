@@ -1,7 +1,7 @@
 (function () {
-    const video = document.getElementById("video-contenido");
+    const reproductor = document.getElementById("trailer-contenido");
 
-    if (video) {
+    if (reproductor) {
         iniciarReproductor();
     } else {
         activarTarjetas();
@@ -104,12 +104,8 @@
         document.title = titulo + " - Domiflix";
         document.getElementById("volver-catalogo").href =
             tipo === "serie" ? "series.html" : "peliculas.html";
-        video.removeAttribute("src");
-
-        if (cartel) {
-            video.poster = cartel;
-        }
-
-        video.load();
+        const consulta = encodeURIComponent(titulo + " tráiler oficial español");
+        reproductor.src = "https://www.youtube.com/embed?listType=search&list=" + consulta;
+        reproductor.title = "Tráiler oficial de " + titulo;
     }
 })();
