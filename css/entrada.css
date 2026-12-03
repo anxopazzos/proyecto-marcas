@@ -68,9 +68,11 @@ body {
 }
 
 
-.pagina-inicial p {
+.pagina-inicial h1 {
     margin: 0;
     color: var(--entry-muted);
+    font-size: 1rem;
+    font-weight: normal;
 }
 
 
@@ -385,7 +387,7 @@ body {
         padding: 48px;
     }
 
-    .pagina-inicial p {
+    .pagina-inicial h1 {
         font-size: 24px;
     }
 

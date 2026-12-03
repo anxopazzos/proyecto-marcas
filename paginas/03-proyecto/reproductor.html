@@ -12,7 +12,10 @@
         <a id="volver-catalogo" class="enlace-volver" href="inicio.html">Volver al catálogo</a>
         <h1 id="titulo-contenido">Reproductor</h1>
         <p id="tipo-contenido"></p>
-        <iframe id="trailer-contenido" class="video-contenido" title="Tráiler oficial" loading="lazy"
+        <video id="video-contenido" class="video-contenido" controls autoplay playsinline preload="metadata"
+            aria-label="Reproductor sin vídeo cargado"></video>
+        <iframe id="trailer-contenido" class="video-contenido" title="Tráiler oficial" hidden loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
     </main>
